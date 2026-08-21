@@ -1,9 +1,28 @@
-An interactive data visualization web app built with Python, Streamlit, and Matplotlib. It provides a simple interface to visualize and analyze data through interactive charts and graphical representations.
+# 🚀 Streamlit Web App
 
-🛠️ Tech Stack
-Python
-Streamlit
-Matplotlib
-🚀 Run Locally
+An interactive web application built using **Python and Streamlit**, designed to provide a simple and user-friendly interface for data processing and visualization.
+
+## 🛠️ Tech Stack
+
+* Python
+* Streamlit
+* Matplotlib
+
+## ⚙️ Setup
+
+Create and activate the virtual environment:
+
+bash
+python -m venv myenv
+myenv\Scripts\activate
+
+Install dependencies:
+
+bash
 pip install -r requirements.txt
+
+Run the app:
+
+bash
 streamlit run app.py
+
